@@ -1,7 +1,6 @@
 # Setu Portal
 
-![MHsetu](<img width="1366" height="683" alt="image" src="https://github.com/user-attachments/assets/d02f1911-4daf-41c8-995d-d3931f721254" />
-)
+![MHT-CET Counsellor Pro Preview](Screenshot%202026-08-16%20211824.jpg)
 
 Setu Portal is a role-based service management platform for Maharashtra public-service workflows.  
 It supports citizens, cyber agents, processors, and admins in one application with dynamic, data-driven service forms.
